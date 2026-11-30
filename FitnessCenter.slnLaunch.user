@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "FitnessCenter.Server2\\FitnessCenter.Server2.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "FitnessCenter.Client\\FitnessCenter.Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

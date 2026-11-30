@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FitnessCenter.Client/FitnessCenter.Client.csproj" />
+  <Project Path="FitnessCenter.Server2/FitnessCenter.Server2.csproj" Id="d914ca37-08b2-489d-a0b1-a5c52d46e720" />
+  <Project Path="FitnessCenter.Shared/FitnessCenter.Shared.csproj" />
+  <Project Path="FitnessServiceTest/FitnessServiceTest.csproj" Id="d040e22f-64e2-4710-9071-496623abc313" />
+</Solution>

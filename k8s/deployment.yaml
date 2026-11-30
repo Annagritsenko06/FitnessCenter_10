@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: fitnesscenter-server
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: fitnesscenter-server
+  template:
+    metadata:
+      labels:
+        app: fitnesscenter-server
+    spec:
+      containers:
+        - name: server
+          image: fitnesscenter_9-server:1.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8080
+          env:
+            - name: APP_MODE
+              valueFrom:
+                configMapKeyRef:
+                  name: fitnesscenter-config
+                  key: APP_MODE
+            - name: ConnectionStrings__FitnessCenter
+              valueFrom:
+                secretKeyRef:
+                  name: fitnesscenter-db-secret         
+                  key: ConnectionStrings__FitnessCenter   

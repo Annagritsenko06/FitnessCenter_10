@@ -20,6 +20,8 @@ project's Git repository (Pipeline script from SCM).
 
 The Jenkins agent needs .NET 10 SDK, Git, Docker with Compose, `kubectl`, and
 access to the Kubernetes context used for the `fitnesscenter-server` Deployment.
+This Jenkinsfile uses Windows `bat` steps, so configure the job to run on a
+Windows Jenkins agent.
 The Test stage starts an isolated, build-specific Compose database and API
 because the existing API tests call `http://127.0.0.1:5000`, runs the regular
 test suite and the Docker-gated tests, then removes the test containers and

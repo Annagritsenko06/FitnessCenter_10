@@ -18,7 +18,7 @@ public class ConsensusClusterTests
             Assert.Equal("AVAILABLE", node.Status);
             Assert.Equal(4, node.PeerIds.Count);
         });
-        Assert.Equal(0, cluster.LeaderId);//уронить
+        Assert.Equal(5, cluster.LeaderId);//уронить
         Assert.Single(nodes, node => node.Role == "LEADER");
     }
 
